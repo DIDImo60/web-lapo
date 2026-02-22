@@ -1,0 +1,39 @@
+body {
+    font-family: Cambria, Cochin, serif;
+    direction: ltr;
+}
+
+h1{
+    font-size: 62px;
+    color: black;
+    text-align: center;
+}
+h2{
+    color: brown;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.content {
+    display: flex;            
+    justify-content: space-around; 
+    align-items: center;    
+}
+
+
+.info {
+    font-size: 16px;
+    flex: 1; 
+    padding-left: 50px;
+}
+
+.image {
+    flex: 1;
+    text-align: center;
+}
+
+input { 
+    font: 14;
+    width: 100px;
+    margin-bottom: 10px;
+}
