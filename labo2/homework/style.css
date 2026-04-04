@@ -1,0 +1,27 @@
+body {
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #007BFF;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+}
+
+.progress {
+  border-radius: 14px;
+}
+
+.list-group-item {
+  border-radius: 8px !important;
+  margin-bottom: 4px;
+}
+
+.badge-pill {
+  font-size: 14px;
+  padding: 6px 12px;
+}

@@ -1,0 +1,16 @@
+body {
+  background-color: #f8f9fa;
+}
+
+h1 {
+  color: #007BFF;
+}
+
+.course-row input,
+.course-row select {
+  border-radius: 4px;
+}
+
+.progress {
+  border-radius: 12px;
+}
